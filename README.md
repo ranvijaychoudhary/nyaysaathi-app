@@ -23,6 +23,6 @@ This is a test version and is not yet on the Play Store. It needs Android 9 or n
 
 A separate small app for the police Personal Information Sheet: speak in Hindi or English, scan an ID card, take the three photographs, and send the PDF.
 
-**[Download Suspect Sheet 1.0.1 for Android (31 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-bcsrka/SuspectSheet-1.0.1.apk)**
+**[Download Suspect Sheet 1.1.0 for Android (48 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-bcsrka/SuspectSheet-1.1.0.apk)**
 
 Install it the same way. It sits beside Nyay Saathi as its own app.
