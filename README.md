@@ -6,15 +6,23 @@ A personal assistant app for police officers, for Android phones. It works on th
 
 ## Download
 
-**[Download Nyay Saathi 0.10.4 for Android (53 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-7yud2a/NyaySaathi-0.10.4.apk)**
+**[Download Nyay Saathi 0.10.5 for Android (53 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-bcsrka/NyaySaathi-0.10.5.apk)**
 
 No sign-in is needed.
 
 ## How to install
 
 1. Tap the download link above on your Android phone and wait for the download to finish.
-2. Open the downloaded file `NyaySaathi-0.10.4.apk`.
+2. Open the downloaded file `NyaySaathi-0.10.5.apk`.
 3. If the phone asks, allow your browser to "install unknown apps", then tap Install.
 4. Open Nyay Saathi and follow the setup.
 
 This is a test version and is not yet on the Play Store. It needs Android 9 or newer.
+
+## Suspect Sheet (संदिग्ध पत्रक)
+
+A separate small app for the police Personal Information Sheet: speak in Hindi or English, scan an ID card, take the three photographs, and send the PDF.
+
+**[Download Suspect Sheet 1.0.0 for Android (31 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-bcsrka/SuspectSheet-1.0.0.apk)**
+
+Install it the same way. It sits beside Nyay Saathi as its own app.
