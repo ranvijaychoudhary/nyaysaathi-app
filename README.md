@@ -19,10 +19,10 @@ No sign-in is needed.
 
 This is a test version and is not yet on the Play Store. It needs Android 9 or newer.
 
-## Suspect Sheet (संदिग्ध पत्रक)
+## Enquiry Form
 
-A separate small app for the police Personal Information Sheet: speak in Hindi or English, scan an ID card, take the three photographs, and send the PDF.
+A separate small app for the police Personal Information Sheet (enquiry report): speak in Hindi or English, scan an ID card or a filled paper form, take the three photographs, and send the PDF. Earlier versions were called Suspect Sheet; this installs over them.
 
-**[Download Suspect Sheet 1.1.0 for Android (48 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-bcsrka/SuspectSheet-1.1.0.apk)**
+**[Download Enquiry Form 1.2.0 for Android (48 MB)](https://github.com/ranvijaychoudhary/nyaysaathi-app/raw/claude/project-thread-bcsrka/EnquiryForm-1.2.0.apk)**
 
 Install it the same way. It sits beside Nyay Saathi as its own app.
